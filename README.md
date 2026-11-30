@@ -55,7 +55,7 @@
    面向 Vite 应用的 AI 国际化工具，提取代码中的文案，结合模型或 MCP 完成翻译，支持 Vue、React 等项目。核心 Vite 插件已发布 2.0.0。
 
 5. [Loci](https://github.com/bosens-China/loci)  
-   为 AI Agent 准备的本地文档知识库，把公开技术文档收录为 Markdown，通过 Web、CLI 和 MCP 搜索与阅读。
+   一个本地技术文档库工具，把公开技术文档收录为 Markdown，并通过 SQLite FTS5 建立全文索引，供 CLI、本机 Web UI 和 AI Agent 共同查阅与维护。
 
 6. [GitFeed](https://github.com/bosens-China/GitFeed)  
    一个本地 Git 周报桌面工具，整理多个仓库的提交记录，生成可以直接复制的 Markdown 周报，支持 macOS、Windows 和 Linux。
