@@ -52,13 +52,13 @@
    一个 Markdown 优先的简历工具，支持编辑、多语言、样式定制、PDF / Markdown 导出与备份，也可以通过 HTTP API 或 MCP 交给 AI Agent 管理。已发布 1.2.0。
 
 4. [ai-i18n](https://github.com/bosens-China/ai-i18n)  
-   面向 Vite 应用的 AI 国际化工具，提取代码中的文案，结合模型或 MCP 完成翻译，支持 Vue、React 等项目。核心 Vite 插件已发布 2.0.0。
+   面向 Vite 8 浏览器应用的轻量原文国际化工具，提取代码中的显式文案，以 JSON 管理基础译文和人工校准，并可通过 Agent Skill 完成补译，支持 Vanilla、Vue 和 React。Vite 插件已发布 4.0.0。
 
 5. [Loci](https://github.com/bosens-China/loci)  
-   一个本地技术文档库工具，把公开技术文档收录为 Markdown，并通过 SQLite FTS5 建立全文索引，供 CLI、本机 Web UI 和 AI Agent 共同查阅与维护。
+   一个本地技术文档库工具，把公开技术文档收录为 Markdown，支持 SQLite FTS5 全文检索与本机向量检索，供 CLI、本机 Web UI 和 AI Agent 共同查阅与维护。
 
-6. [GitFeed](https://github.com/bosens-China/GitFeed)  
-   一个本地 Git 周报桌面工具，整理多个仓库的提交记录，生成可以直接复制的 Markdown 周报，支持 macOS、Windows 和 Linux。
+6. [AgentWeave](https://github.com/bosens-China/AgentWeave)  
+   一个本地 Agent 资源管理与分发工具，集中管理 Skills、MCP、全局指令和插件，通过 CLI 与本机 Web UI 在不同 Agent 间导入、预览并同步。已发布 0.4.0。
 
 还有一些仓库是我在项目和学习过程中做的开源项目，这里就先列出其中比较有代表性的一些。
 
