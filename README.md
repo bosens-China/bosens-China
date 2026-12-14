@@ -58,7 +58,7 @@
    一个本地技术文档库工具，把公开技术文档收录为 Markdown，支持 SQLite FTS5 全文检索与本机向量检索，供 CLI、本机 Web UI 和 AI Agent 共同查阅与维护。
 
 6. [AgentWeave](https://github.com/bosens-China/AgentWeave)  
-   一个本地 Agent 资源管理与分发工具，集中管理 Skills、MCP、全局指令和插件，通过 CLI 与本机 Web UI 在不同 Agent 间导入、预览并同步。已发布 0.4.0。
+   一个本地 Agent 资源管理与分发工具，集中管理 Skills、MCP、全局指令和插件，通过 CLI 与本机 Web UI 在不同 Agent 间导入、预览并同步。CLI 已发布 0.6.0。
 
 还有一些仓库是我在项目和学习过程中做的开源项目，这里就先列出其中比较有代表性的一些。
 
