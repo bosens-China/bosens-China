@@ -42,11 +42,11 @@
 
 ## 🧩 一些作品
 
-1. [Python 之美：一门语言的温柔与克制](https://github.com/bosens-China/python-beauty)  
-   一本结合 AI 一起完成的电子书，希望通过它，重新认识当下的 Python。
+1. [Python 漫游指南](https://github.com/bosens-China/pyjourney)  
+   一本以 Python 3.15 官方文档为参考的中文读本，从零基础讲到日常开发，用图解和交互演示解释语言概念。[在线阅读](https://bosens-china.github.io/pyjourney/)
 
 2. [Vue Static Template](https://github.com/bosens-China/Vue-static-template)  
-   面向静态出包的 Vue 3 单文件组件编译器与 Vite 插件，用精简的 Vue 语法构建单页或多页站点；纯静态页面可以输出 0 B JavaScript，同时支持细粒度的原生 DOM 更新。已发布 0.11.2。
+   面向静态出包的 Vue 3 单文件组件编译器与 Vite 插件，用精简的 Vue 语法构建单页或多页站点；纯静态页面可以输出 0 B JavaScript，同时支持细粒度的原生 DOM 更新。LuLu 组件库已并入同一仓库，Vite 插件已发布 0.23.0。
 
 3. [ResumeFlow](https://github.com/bosens-China/ResumeFlow)  
    一个 Markdown 优先的简历工具，支持编辑、多语言、样式定制、PDF / Markdown 导出与备份，也可以通过 HTTP API 或 MCP 交给 AI Agent 管理。已发布 1.2.0。
@@ -55,10 +55,10 @@
    面向 Vite 8 浏览器应用的轻量原文国际化工具，提取代码中的显式文案，以 JSON 管理基础译文和人工校准，并可通过 Agent Skill 完成补译，支持 Vanilla、Vue 和 React。Vite 插件已发布 4.1.0。
 
 5. [Loci](https://github.com/bosens-China/loci)  
-   一个本地技术文档库工具，把公开技术文档收录为 Markdown，支持 SQLite FTS5 全文检索与本机向量检索，供 CLI、本机 Web UI 和 AI Agent 共同查阅与维护。
+   一个本地技术文档库工具，把公开技术文档和 OpenAPI 规范按版本收录为 Markdown。AI Agent 可以通过 Skill 和 CLI 按依赖版本查原文、附上出处，也可以在本机 Web UI 浏览和修订文档。
 
 6. [AgentWeave](https://github.com/bosens-China/AgentWeave)  
-   一个本地 Agent 资源管理与分发工具，集中管理 Skills、MCP、全局指令和插件，通过 CLI 与本机 Web UI 在不同 Agent 间导入、预览并同步。CLI 已发布 0.10.2。
+   一个本地 Agent 资源管理与分发工具，通过 CLI 盘点、预览并同步不同编码助手的 Skills、MCP、全局规则和插件，也能从一份配置构建多平台插件。CLI 已发布 1.2.0。
 
 还有一些仓库是我在项目和学习过程中做的开源项目，这里就先列出其中比较有代表性的一些。
 
